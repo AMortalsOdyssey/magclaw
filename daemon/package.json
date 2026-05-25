@@ -1,6 +1,6 @@
 {
   "name": "@magclaw/daemon",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Local MagClaw daemon that connects a user's computer to MagClaw Cloud.",
   "type": "module",
   "bin": {
@@ -9,9 +9,11 @@
   "publishConfig": {
     "access": "public"
   },
+  "dependencies": {
+    "@magclaw/cli-core": "0.1.22"
+  },
   "files": [
     "bin/",
-    "src/",
     "README.md"
   ],
   "engines": {
